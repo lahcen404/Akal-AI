@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Frontend / Node.js
+node_modules/
+.vite/
+coverage/
+npm-debug.log*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and model artifacts
+ml/datasets/raw/**
+!ml/datasets/raw/.gitkeep
+ml/datasets/processed/**
+!ml/datasets/processed/.gitkeep
+ml/models/checkpoints/**
+!ml/models/checkpoints/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.h5
+ml/runs/
+runs/
+training_logs/
+
+# Uploads and generated data
+backend/uploads/plant_images/**
+!backend/uploads/plant_images/.gitkeep
+backend/uploads/annotated_images/**
+!backend/uploads/annotated_images/.gitkeep
+backend/uploads/reports/**
+!backend/uploads/reports/.gitkeep
+chroma/
+chroma_db/
+chroma_data/
+**/chroma.sqlite3
+*.tmp
+*.temp
+*.log
+reports/generated/
+generated_reports/
+
+# MLOps outputs
+mlruns/
+mlartifacts/
+mlflow-artifacts/
+mlops/mlflow/artifacts/
+mlops/airflow/logs/
+airflow/logs/
+prometheus_data/
+prometheus/data/
+grafana_data/
+grafana/data/
+mlops/evidently/reports/
+evidently_reports/
+
+# Docker and operating-system files
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ignore local VS Code settings while allowing shared workspace recommendations.
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Keep directory placeholders trackable.
+!.gitkeep
